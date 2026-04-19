@@ -1,0 +1,304 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Интернет-магазин" id="ecommerce">
+    <mxGraphModel dx="4375" dy="1318" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="user" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#2C3E50;fontStyle=3;" value="&lt;b&gt;abstract User&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr" parent="user" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="# id: int&#xa;# name: string&#xa;# email: string&#xa;# phone: string&#xa;# role: UserRole" vertex="1">
+          <mxGeometry height="80" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="user_line" parent="user" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="user_methods" parent="user" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ register(): void&#xa;+ login(): AuthToken&#xa;+ updateProfile(): void" vertex="1">
+          <mxGeometry height="52" width="260" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#2C3E50;" value="&lt;b&gt;Customer&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="-160" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="customer_attr" parent="customer" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- loyaltyPoints: int&#xa;- orders: List&amp;lt;Order&amp;gt;&#xa;- cart: ShoppingCart" vertex="1">
+          <mxGeometry height="60" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="customer_line" parent="customer" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="customer_methods" parent="customer" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ addToCart(): void&#xa;+ checkout(): Order&#xa;+ leaveReview(): Review" vertex="1">
+          <mxGeometry height="72" width="260" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#2C3E50;" value="&lt;b&gt;Administrator&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="280" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_attr" parent="admin" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- permissions: List&amp;lt;Permission&amp;gt;&#xa;- actionLogs: List&amp;lt;AdminLog&amp;gt;" vertex="1">
+          <mxGeometry height="60" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_line" parent="admin" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_methods" parent="admin" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ createProduct(): void&#xa;+ manageOrders(): void&#xa;+ viewAnalytics(): Report" vertex="1">
+          <mxGeometry height="72" width="260" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="inh_customer" edge="1" parent="1" source="user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=20;" target="customer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="210" />
+              <mxPoint x="-30" y="210" />
+              <mxPoint x="-30" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh_admin" edge="1" parent="1" source="user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=20;" target="admin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="210" />
+              <mxPoint x="410" y="210" />
+              <mxPoint x="410" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="product" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#1E8449;" value="&lt;b&gt;Product&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="-160" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr" parent="product" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: int&#xa;- name: string&#xa;- price: decimal&#xa;- stockQuantity: int&#xa;- discount: float&#xa;- category: Category" vertex="1">
+          <mxGeometry height="80" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="product_line" parent="product" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="product_methods" parent="product" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ create(): void&#xa;+ update(): void&#xa;+ getFinalPrice(): decimal" vertex="1">
+          <mxGeometry height="52" width="260" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="category" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#1E8449;" value="&lt;b&gt;Category&lt;/b&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-160" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="category_attr" parent="category" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: int&#xa;- name: string&#xa;- parentCategory: Category" vertex="1">
+          <mxGeometry height="60" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="category_line" parent="category" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="category_methods" parent="category" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getProducts(): List&amp;lt;Product&amp;gt;" vertex="1">
+          <mxGeometry height="32" width="260" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="order" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#B7950B;" value="&lt;b&gt;Order&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="600" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="order_attr" parent="order" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: int&#xa;- createdAt: Date&#xa;- status: OrderStatus&#xa;- totalAmount: decimal&#xa;- shippingAddress: string" vertex="1">
+          <mxGeometry height="80" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="order_line" parent="order" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="order_methods" parent="order" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ place(): void&#xa;+ cancel(): void&#xa;+ updateStatus(): void" vertex="1">
+          <mxGeometry height="52" width="260" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="cart" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#B7950B;" value="&lt;b&gt;ShoppingCart&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="280" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="cart_attr" parent="cart" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: int&#xa;- items: List&amp;lt;CartItem&amp;gt;&#xa;- promocode: PromoCode" vertex="1">
+          <mxGeometry height="60" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cart_line" parent="cart" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="cart_methods" parent="cart" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ addItem(): void&#xa;+ removeItem(): void&#xa;+ checkout(): Order" vertex="1">
+          <mxGeometry height="72" width="260" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8DAEF;strokeColor=#6C3483;fontStyle=3;" value="&lt;b&gt;abstract Payment&lt;/b&gt;" vertex="1">
+          <mxGeometry height="160" width="260" x="40" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="payment_attr" parent="payment" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="# id: int&#xa;# amount: decimal&#xa;# status: PaymentStatus&#xa;# createdAt: Date" vertex="1">
+          <mxGeometry height="70" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="payment_line" parent="payment" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="payment_methods" parent="payment" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ process(): bool&#xa;+ refund(): bool" vertex="1">
+          <mxGeometry height="52" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="card" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8DAEF;strokeColor=#6C3483;" value="&lt;b&gt;CardPayment&lt;/b&gt;" vertex="1">
+          <mxGeometry height="140" width="260" x="-200" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="card_attr" parent="card" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- cardNumber: string&#xa;- cardHolder: string&#xa;- expiryDate: Date" vertex="1">
+          <mxGeometry height="60" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="card_line" parent="card" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="card_methods" parent="card" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ validate(): bool" vertex="1">
+          <mxGeometry height="42" width="260" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="wallet" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8DAEF;strokeColor=#6C3483;" value="&lt;b&gt;WalletPayment&lt;/b&gt;" vertex="1">
+          <mxGeometry height="140" width="260" x="280" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="wallet_attr" parent="wallet" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- walletId: string&#xa;- provider: WalletProvider" vertex="1">
+          <mxGeometry height="60" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="wallet_line" parent="wallet" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="wallet_methods" parent="wallet" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getBalance(): decimal" vertex="1">
+          <mxGeometry height="42" width="260" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="inh_card" edge="1" parent="1" source="payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=20;" target="card">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="1220" />
+              <mxPoint x="-70" y="1220" />
+              <mxPoint x="-70" y="1300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh_wallet" edge="1" parent="1" source="payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=20;" target="wallet">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="1220" />
+              <mxPoint x="410" y="1220" />
+              <mxPoint x="410" y="1300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="delivery" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Delivery&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="600" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery_attr" parent="delivery" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: int&#xa;- address: string&#xa;- status: DeliveryStatus&#xa;- trackingNumber: string&#xa;- estimatedDate: Date" vertex="1">
+          <mxGeometry height="80" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery_line" parent="delivery" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery_methods" parent="delivery" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ dispatch(): void&#xa;+ track(): TrackingInfo&#xa;+ complete(): void" vertex="1">
+          <mxGeometry height="52" width="260" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="review" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FAD7A1;strokeColor=#B7950B;" value="&lt;b&gt;Review&lt;/b&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="940" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="review_attr" parent="review" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: int&#xa;- rating: int&#xa;- comment: string&#xa;- createdAt: Date" vertex="1">
+          <mxGeometry height="70" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="review_line" parent="review" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="review_methods" parent="review" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ create(): void&#xa;+ delete(): void" vertex="1">
+          <mxGeometry height="42" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="promo" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FAD7A1;strokeColor=#B7950B;" value="&lt;b&gt;PromoCode&lt;/b&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="940" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="promo_attr" parent="promo" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- code: string&#xa;- discountType: DiscountType&#xa;- discountValue: decimal&#xa;- expiryDate: Date" vertex="1">
+          <mxGeometry height="70" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="promo_line" parent="promo" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="promo_methods" parent="promo" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ validate(): bool&#xa;+ apply(): decimal" vertex="1">
+          <mxGeometry height="42" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="orderitem" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#B7950B;" value="&lt;b&gt;OrderItem&lt;/b&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="940" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="orderitem_attr" parent="orderitem" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- quantity: int&#xa;- unitPrice: decimal" vertex="1">
+          <mxGeometry height="50" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="orderitem_line" parent="orderitem" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="orderitem_methods" parent="orderitem" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getTotal(): decimal" vertex="1">
+          <mxGeometry height="42" width="260" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="link_customer_order" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="order" value="places">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="450" />
+              <mxPoint x="730" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_customer_cart" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=diamondThin;endFill=1;endSize=20;" target="cart" value="has">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="500" />
+              <mxPoint x="410" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_cart_order" edge="1" parent="1" source="cart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;" target="order" value="checkout">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="635" />
+              <mxPoint x="730" y="635" />
+              <mxPoint x="730" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_order_payment" edge="1" parent="1" source="order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="payment" value="has">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="450" />
+              <mxPoint x="500" y="820" />
+              <mxPoint x="170" y="820" />
+              <mxPoint x="170" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_order_delivery" edge="1" parent="1" source="order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="delivery" value="has">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="450" />
+              <mxPoint x="860" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_product_category" edge="1" parent="1" source="product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="category" value="belongs to">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-30" y="770" />
+              <mxPoint x="-30" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_product_orderitem" edge="1" parent="1" source="product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;" target="orderitem" value="referenced in">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="770" />
+              <mxPoint x="700" y="770" />
+              <mxPoint x="1070" y="770" />
+              <mxPoint x="1070" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_customer_review" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="review" value="writes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="450" />
+              <mxPoint x="500" y="400" />
+              <mxPoint x="1070" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_product_review" edge="1" parent="1" source="product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="review" value="receives">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="700" />
+              <mxPoint x="600" y="300" />
+              <mxPoint x="1070" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_cart_promo" edge="1" parent="1" source="cart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;" target="promo" value="applies">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="635" />
+              <mxPoint x="940" y="635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_factory" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;fontSize=10;" value="Паттерн Фабрика:&#xa;interface ProductFactory {&#xa;  createProduct(type): Product&#xa;}&#xa;ElectronicsFactory, ClothingFactory" vertex="1">
+          <mxGeometry height="80" width="260" x="940" y="920" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

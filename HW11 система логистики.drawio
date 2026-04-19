@@ -1,0 +1,154 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Логистика" id="logistics">
+    <mxGraphModel dx="2289" dy="1171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="customer_web" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Customer Web App&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="30" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="customer_web_inner" parent="customer_web" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[REST Client]&#xa;[WebSocket Client]" vertex="1">
+          <mxGeometry height="70" width="200" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="courier_app" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Courier Mobile App&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="30" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="courier_app_inner" parent="courier_app" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[REST Client]&#xa;[GPS Tracker]" vertex="1">
+          <mxGeometry height="70" width="200" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="backend" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Backend Server&lt;/b&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="320" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="backend_inner" parent="backend" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[REST API / GraphQL]&#xa;[Order Manager]&#xa;[Route Client]&#xa;[Warehouse Client]&#xa;[Notification Client]" vertex="1">
+          <mxGeometry height="110" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="database" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Database&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="700" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="database_inner" parent="database" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[SQL Interface]&#xa;[Data Access Layer]" vertex="1">
+          <mxGeometry height="70" width="220" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="route_opt" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Route Optimization&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="260" x="320" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="route_opt_inner" parent="route_opt" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[Route Calculator]&#xa;[Optimization Engine]" vertex="1">
+          <mxGeometry height="70" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="warehouse" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Warehouse Management&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="700" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="warehouse_inner" parent="warehouse" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[Inventory API]&#xa;[Stock Manager]" vertex="1">
+          <mxGeometry height="70" width="220" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="notification" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Notification System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="260" x="320" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="notification_inner" parent="notification" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[SMS Gateway]&#xa;[Email Service]&#xa;[Push Notifications]" vertex="1">
+          <mxGeometry height="70" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#1F618D;" value="&lt;b&gt;Analytics System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="700" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics_inner" parent="analytics" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[Report API]&#xa;[Metrics Analyzer]" vertex="1">
+          <mxGeometry height="70" width="220" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="external_courier" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FAD7A1;strokeColor=#B7950B;" value="&lt;b&gt;&lt;i&gt;&lt;&lt;external&gt;&gt;&lt;/i&gt;&lt;/b&gt;&#xa;Courier Services API" vertex="1">
+          <mxGeometry height="100" width="260" x="320" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="external_courier_inner" parent="external_courier" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[Delivery Tracking API]&#xa;[Webhook]" vertex="1">
+          <mxGeometry height="55" width="260" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="external_payment" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FAD7A1;strokeColor=#B7950B;" value="&lt;b&gt;&lt;i&gt;&lt;&lt;external&gt;&gt;&lt;/i&gt;&lt;/b&gt;&#xa;Payment Systems" vertex="1">
+          <mxGeometry height="100" width="220" x="700" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="external_payment_inner" parent="external_payment" style="text;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="[Banking API]&#xa;[Wallet API]" vertex="1">
+          <mxGeometry height="55" width="220" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="link_customer_backend" edge="1" parent="1" source="customer_web" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeWidth=2;" target="backend" value="REST API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="link_courier_backend" edge="1" parent="1" source="courier_app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeWidth=2;" target="backend" value="REST + GPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="link_backend_database" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="database" value="SQL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="link_backend_route" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;" target="route_opt" value="gRPC">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="270" />
+              <mxPoint x="450" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_backend_warehouse" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="warehouse" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="195" />
+              <mxPoint x="700" y="195" />
+              <mxPoint x="700" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_warehouse_database" edge="1" parent="1" source="warehouse" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;" target="database" value="SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="360" />
+              <mxPoint x="810" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_backend_notification" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="notification" value="Message Queue">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="270" />
+              <mxPoint x="450" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_database_analytics" edge="1" parent="1" source="database" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;" target="analytics" value="SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="230" />
+              <mxPoint x="810" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_backend_courier" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="external_courier" value="REST + Webhook">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="270" />
+              <mxPoint x="450" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_route_courier" edge="1" parent="1" source="route_opt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;" target="external_courier" value="API">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="470" />
+              <mxPoint x="450" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link_backend_payment" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" target="external_payment" value="API">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="195" />
+              <mxPoint x="810" y="195" />
+              <mxPoint x="810" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_scalability" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;fontSize=10;" value="Масштабирование:&#xa;- Микросервисная архитектура&#xa;- Kubernetes оркестрация&#xa;- Message Queue (RabbitMQ)" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="note_monitoring" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;fontSize=10;" value="Мониторинг:&#xa;- Prometheus + Grafana&#xa;- ELK Stack для логов&#xa;- Alert Manager" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="note_returns" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;fontSize=10;" value="Управление возвратами:&#xa;- Return Module&#xa;- Refund Processor&#xa;- Quality Check" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
